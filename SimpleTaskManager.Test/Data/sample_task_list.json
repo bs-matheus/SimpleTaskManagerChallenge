@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Finalize project report",
+    "description": "Complete and review the final report for the marketing project",
+    "priority": "High",
+    "dueDate": "2026-04-25T18:00:00",
+    "status": "InProgress"
+  },
+  {
+    "name": "Team meeting",
+    "description": "Weekly sync meeting with the development team",
+    "priority": "Medium",
+    "dueDate": "2026-04-22T10:00:00",
+    "status": "Pending"
+  },
+  {
+    "name": "Fix login bug",
+    "description": "Resolve authentication issue affecting mobile users",
+    "priority": "High",
+    "dueDate": "2026-04-23T16:00:00",
+    "status": "InProgress"
+  },
+  {
+    "name": "Update documentation",
+    "description": "Revise API documentation with latest endpoints",
+    "priority": "Low",
+    "dueDate": "2026-04-28T12:00:00",
+    "status": "Pending"
+  },
+  {
+    "name": "Code review",
+    "description": "Review pull requests submitted by team members",
+    "priority": "Medium",
+    "dueDate": "2026-04-22T15:00:00",
+    "status": "Completed"
+  },
+  {
+    "name": "Prepare presentation",
+    "description": "Create slides for quarterly business review",
+    "priority": "High",
+    "dueDate": "2026-04-26T09:00:00",
+    "status": "InProgress"
+  },
+  {
+    "name": "Database backup",
+    "description": "Perform full backup of production database",
+    "priority": "Medium",
+    "dueDate": "2026-04-21T23:00:00",
+    "status": "Completed"
+  },
+  {
+    "name": "Client follow-up",
+    "description": "Send follow-up email regarding proposal feedback",
+    "priority": "Low",
+    "dueDate": "2026-04-24T14:00:00",
+    "status": "Pending"
+  },
+  {
+    "name": "Optimize queries",
+    "description": "Improve performance of slow database queries",
+    "priority": "High",
+    "dueDate": "2026-04-27T17:00:00",
+    "status": "InProgress"
+  },
+  {
+    "name": "Design mockups",
+    "description": "Create UI mockups for new dashboard feature",
+    "priority": "Medium",
+    "dueDate": "2026-04-29T11:00:00",
+    "status": "Pending"
+  },
+  {
+    "name": "Security audit",
+    "description": "Run vulnerability scans and fix identified issues",
+    "priority": "High",
+    "dueDate": "2026-05-02T16:00:00",
+    "status": "Pending"
+  },
+  {
+    "name": "Write unit tests",
+    "description": "Increase code coverage for service layer",
+    "priority": "Medium",
+    "dueDate": "2026-04-30T13:00:00",
+    "status": "InProgress"
+  },
+  {
+    "name": "Deploy new version",
+    "description": "Release version 2.3.0 to production environment",
+    "priority": "High",
+    "dueDate": "2026-05-01T20:00:00",
+    "status": "Pending"
+  },
+  {
+    "name": "Clean workspace",
+    "description": "Organize files and remove unused resources",
+    "priority": "Low",
+    "dueDate": "2026-04-26T18:00:00",
+    "status": "Completed"
+  },
+  {
+    "name": "Research new tools",
+    "description": "Evaluate new project management tools for the team",
+    "priority": "Low",
+    "dueDate": "2026-05-03T10:00:00",
+    "status": "Pending"
+  }
+]

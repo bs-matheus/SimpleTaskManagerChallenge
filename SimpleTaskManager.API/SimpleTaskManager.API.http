@@ -1,0 +1,6 @@
+@SimpleTaskManager.API_HostAddress = http://localhost:5096
+
+GET {{SimpleTaskManager.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
